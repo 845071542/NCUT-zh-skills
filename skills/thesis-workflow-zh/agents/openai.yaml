@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文学位论文写作与审查"
+  short_description: "从研究材料拟纲、起草和润色，核对技术证据、章节逻辑与学校模板版式"
+  default_prompt: "使用 $thesis-workflow-zh，根据主稿和研究材料审查指定章节，列出证据、章节衔接和语言问题，先交付审查意见。"
