@@ -18,12 +18,12 @@
 如果已有 `$skill-installer`，在 Codex 输入：
 
 ```text
-使用 $skill-installer 从 GitHub 仓库 845071542/-skill 的 main 分支安装 skills/thesis-workflow-zh。
+使用 $skill-installer 从 GitHub 仓库 845071542/NCUT-zh-skills 的 main 分支安装 skills/thesis-workflow-zh。
 ```
 
 ### 手动安装
 
-1. 在本仓库点击 **Code → Download ZIP**，或运行 `git clone https://github.com/845071542/-skill.git thesis-workflow-zh-repo`。
+1. 在本仓库点击 **Code → Download ZIP**，或运行 `git clone https://github.com/845071542/NCUT-zh-skills.git`。
 2. 将解压或克隆所得的 `skills/thesis-workflow-zh` 整个文件夹复制到 Codex 的用户技能目录，保留 `agents` 和 `references`。常用路径为 `~/.codex/skills`，Windows 为 `%USERPROFILE%\.codex\skills`。若已配置 `CODEX_HOME`，使用该目录下的 `skills`。
 3. 在新的 Codex 对话中输入 `$thesis-workflow-zh` 并添加任务。若列表未刷新，重启 Codex 后重试。
 
